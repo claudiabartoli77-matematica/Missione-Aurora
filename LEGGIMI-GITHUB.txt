@@ -1,0 +1,12 @@
+MISSIONE RIFUGIO AURORA — COPIA PER GITHUB PAGES
+
+1. Apri il repository GitHub destinato al progetto.
+2. Carica TUTTI i file di questa cartella insieme, senza creare sottocartelle.
+3. Non rinominare i file e non eliminare il file .nojekyll.
+4. In GitHub apri Settings > Pages.
+5. In Build and deployment scegli Deploy from a branch.
+6. Seleziona il branch main e la cartella /(root), quindi Save.
+7. Attendi alcuni minuti e usa il collegamento mostrato da GitHub Pages.
+
+Il file iniziale del sito è index.html.
+Questa copia funziona senza ChatGPT, senza chiavi API e senza database.
